@@ -1,0 +1,12 @@
+# This repository is only the public download page. Ignore everything...
+/*
+# ...except the page itself
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/screenshots/
+
+# The app's source and the installer do not belong here:
+# installers go to GitHub Releases (release.py uploads them).
+*.exe
+*.env
